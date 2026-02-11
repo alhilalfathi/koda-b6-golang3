@@ -1,0 +1,2 @@
+## Search Name Function Module
+Program ini dapat digunakan untuk mencari data nama yang terdapat di dalam slice. Package yang digunakan yaitu fmt yang digunakan untuk menghandle input output dan package strings untuk memanipulasi string, dalam program ini digunakan untuk membuat string lowercast dan untuk pencarian nama.
